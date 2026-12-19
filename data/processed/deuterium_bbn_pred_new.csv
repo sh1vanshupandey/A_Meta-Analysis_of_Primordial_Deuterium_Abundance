@@ -1,0 +1,83 @@
+raw_row_id,record_type,bibcode,publication_date,category,y_D,sigma_plus_raw,sigma_minus_raw,notes,provenance,absorber_system_as_published,absorber_system_canonical,absorber_redshift,additional_field_12,bibliography_key,bibliography_reference,year,frac_year,sigma_sym,is_asymmetric,is_limit,is_missing_val,is_missing_err,is_neg_err,is_zero_err,is_one_sided_zero_err,usable_unweighted,usable_weighted,exclusion_reason,is_exact_subset_dup,is_new,is_obs,is_bbn
+13,DATA,1996ApJ...458..637H,1996/02,BBN_PRED_NEW,3.5,2.7,1.8,,Standard BBN,,,,,,,1996,1996.125,2.25,True,False,False,False,False,False,False,True,True,,False,True,False,True
+324,DATA,2003PhLB..567..227C,2003/08,BBN_PRED_NEW,2.75,0.24,0.19,,,,,,,,,2003,2003.625,0.215,True,False,False,False,False,False,False,True,True,,False,True,False,True
+363,DATA,2004AIPC..704..341C,2004/04,BBN_PRED_NEW,2.6,0.19,0.17,,WMAP + Standard BBN,,,,,,,2004,2004.2916666666667,0.18,True,False,False,False,False,False,False,True,True,,False,True,False,True
+395,DATA,2006lgal.symp...16S,2006/00,BBN_PRED_NEW,2.57,0.27,0.27,Spergel+2003 baryon density,,,,,,,,2006,2006.5,0.27,False,False,False,False,False,False,False,True,True,,False,True,False,True
+396,DATA,2006lgal.symp...16S,2006/00,BBN_PRED_NEW,2.6,0.2,0.18,Burles+2001 nuclear cross-sections,,,,,,,,2006,2006.5,0.19,True,False,False,False,False,False,False,True,True,,False,True,False,True
+410,DATA,2007JPhG...34..163C,2007/02,BBN_PRED_NEW,2.51,0.37,0.37,,"Standard BBN, WMAP",,,,,,,2007,2007.125,0.37,False,False,False,False,False,False,False,True,True,,False,True,False,True
+414,DATA,2007ApJ...666..636P,2007/09,BBN_PRED_NEW,2.78,2.28,0.98,Based on their Y_p determination,,,,,,,,2007,2007.7083333333333,1.63,True,False,False,False,False,False,False,True,True,,False,True,False,True
+417,DATA,2007PhRvD..76f3513D,2007/09,BBN_PRED_NEW,2.61,0.04,0.04,,,,,,,,,2007,2007.7083333333333,0.04,False,False,False,False,False,False,False,True,True,,False,True,False,True
+490,DATA,2012JCAP...02..032C,2012/02,BBN_PRED_NEW,2.4,0.1,0.1,,WMAP,,,,,,,2012,2012.125,0.1,False,False,False,False,False,False,False,True,True,,False,True,False,True
+538,DATA,2014PhRvD..90b3543D,2014/07,BBN_PRED_NEW,2.65,0.07,0.07,,"Planck/BBN, PArthENoPE",,,,,,,2014,2014.5416666666667,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+540,DATA,2014PhRvD..90b3543D,2014/07,BBN_PRED_NEW,2.58,0.07,0.07,,,,,,,,,2014,2014.5416666666667,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+542,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.661,0.055,0.055,,Standard BBN,,,,,,,2014,2014.875,0.055,False,False,False,False,False,False,False,True,True,,False,True,False,True
+543,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.585,0.067,0.067,,Standard BBN + extensions,,,,,,,2014,2014.875,0.067,False,False,False,False,False,False,False,True,True,,False,True,False,True
+544,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.638,0.057,0.057,,Standard BBN + extensions,,,,,,,2014,2014.875,0.057,False,False,False,False,False,False,False,True,True,,False,True,False,True
+545,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.692,0.065,0.065,,Standard BBN + extensions,,,,,,,2014,2014.875,0.065,False,False,False,False,False,False,False,True,True,,False,True,False,True
+546,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.753,0.094,0.094,,Standard BBN + extensions,,,,,,,2014,2014.875,0.094,False,False,False,False,False,False,False,True,True,,False,True,False,True
+547,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.636,0.057,0.057,,Standard BBN + extensions,,,,,,,2014,2014.875,0.057,False,False,False,False,False,False,False,True,True,,False,True,False,True
+548,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.611,0.059,0.059,,Standard BBN + extensions,,,,,,,2014,2014.875,0.059,False,False,False,False,False,False,False,True,True,,True,True,False,True
+549,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.658,0.055,0.055,,Standard BBN + extensions,,,,,,,2014,2014.875,0.055,False,False,False,False,False,False,False,True,True,,False,True,False,True
+550,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.656,0.055,0.055,,Standard BBN + extensions,,,,,,,2014,2014.875,0.055,False,False,False,False,False,False,False,True,True,,False,True,False,True
+551,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.617,0.074,0.074,,Standard BBN + extensions,,,,,,,2014,2014.875,0.074,False,False,False,False,False,False,False,True,True,,False,True,False,True
+552,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.65,0.068,0.068,,Standard BBN + extensions,,,,,,,2014,2014.875,0.068,False,False,False,False,False,False,False,True,True,,False,True,False,True
+553,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.763,0.092,0.092,,Standard BBN + extensions,,,,,,,2014,2014.875,0.092,False,False,False,False,False,False,False,True,True,,False,True,False,True
+554,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.611,0.061,0.061,,Standard BBN + extensions,,,,,,,2014,2014.875,0.061,False,False,False,False,False,False,False,True,True,,True,True,False,True
+555,DATA,2014PhRvD..90j3514S,2014/11,BBN_PRED_NEW,2.528,0.079,0.079,,Standard BBN + extensions,,,,,,,2014,2014.875,0.079,False,False,False,False,False,False,False,True,True,,False,True,False,True
+574,DATA,2015PhRvD..92l3526C,2015/12,BBN_PRED_NEW,2.45,0.1,0.1,,,,,,,,,2015,2015.9583333333333,0.1,False,False,False,False,False,False,False,True,True,,False,True,False,True
+640,DATA,2016A&A...594A..13P,2016/09,BBN_PRED_NEW,2.62,0.15,0.15,,Planck TT+lowP,,,,,,,2016,2016.7083333333333,0.15,False,False,False,False,False,False,False,True,True,,False,True,False,True
+641,DATA,2016A&A...594A..13P,2016/09,BBN_PRED_NEW,2.612,0.14,0.14,,Planck TT+lowP+BAO,,,,,,,2016,2016.7083333333333,0.14,False,False,False,False,False,False,False,True,True,,False,True,False,True
+642,DATA,2016A&A...594A..13P,2016/09,BBN_PRED_NEW,2.614,0.13,0.13,,"Planck TT,TE,EE+lowP",,,,,,,2016,2016.7083333333333,0.13,False,False,False,False,False,False,False,True,True,,False,True,False,True
+643,DATA,2016A&A...594A..13P,2016/09,BBN_PRED_NEW,2.606,0.13,0.13,,"Planck TT,TE,EE+lowP+BAO",,,,,,,2016,2016.7083333333333,0.13,False,False,False,False,False,False,False,True,True,,False,True,False,True
+645,DATA,2016ApJ...830..148C,2016/10,BBN_PRED_NEW,2.414,0.047,0.047,,Planck/BBN,,,,,,,2016,2016.7916666666667,0.047,False,False,False,False,False,False,False,True,True,,False,True,False,True
+657,DATA,2017ApJ...834..165H,2017/01,BBN_PRED_NEW,3.2,0.05,0.06,1.069 < q < 1.082,,,,,,,,2017,2017.0416666666667,0.055,True,False,False,False,False,False,False,True,True,,False,True,False,True
+659,DATA,2017Univ....3...44R,2017/05,BBN_PRED_NEW,2.49,0.04,0.04,,AlterBBN,,,,,,,2017,2017.375,0.04,False,False,False,False,False,False,False,True,True,,False,True,False,True
+665,DATA,2017Univ....3...44R,2017/05,BBN_PRED_NEW,2.456,0.057,0.057,,, ,,,,,,2017,2017.375,0.057,False,False,False,False,False,False,False,True,True,,False,True,False,True
+704,DATA,2017EPJWC.14601008P,2017/09,BBN_PRED_NEW,2.647,0.008,0.008,Process: CC, ,,,,,,,2017,2017.7083333333333,0.008,False,False,False,False,False,False,False,True,True,,False,True,False,True
+705,DATA,2017EPJWC.14601008P,2017/09,BBN_PRED_NEW,2.629,0.001,0.001,Process: 0T, ,,,,,,,2017,2017.7083333333333,0.001,False,False,False,False,False,False,False,True,True,,False,True,False,True
+706,DATA,2017EPJWC.14601008P,2017/09,BBN_PRED_NEW,2.65,0.009,0.009,"Processes: CC, 0T", ,,,,,,,2017,2017.7083333333333,0.009,False,False,False,False,False,False,False,True,True,,False,True,False,True
+707,DATA,2017EPJWC.14601008P,2017/09,BBN_PRED_NEW,2.636,0.004,0.004,Process: Trans, ,,,,,,,2017,2017.7083333333333,0.004,False,False,False,False,False,False,False,True,True,,False,True,False,True
+708,DATA,2017EPJWC.14601008P,2017/09,BBN_PRED_NEW,2.659,0.012,0.012,"Processes: CC, 0T, Trans", ,,,,,,,2017,2017.7083333333333,0.012,False,False,False,False,False,False,False,True,True,,False,True,False,True
+711,DATA,2017KPCB...33..255N,2017/11,BBN_PRED_NEW,2.614,0.057,0.06,,Planck/BBN,,,,,,,2017,2017.875,0.058499999999999996,True,False,False,False,False,False,False,True,True,,False,True,False,True
+712,DATA,2018EPJWC.16501038M,2018/01,BBN_PRED_NEW,2.65,0.07,0.07,,,,,,,,,2018,2018.0416666666667,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+774,DATA,2019arXiv190912046P,2019/09,BBN_PRED_NEW,2.45,0.05,0.05,,EZ_BBN,,,,,,,2019,2019.7083333333333,0.05,False,False,False,False,False,False,False,True,True,,False,True,False,True
+775,DATA,2019arXiv190912046P,2019/09,BBN_PRED_NEW,2.459,0.036,0.036,,PRIMAT,,,,,,,2019,2019.7083333333333,0.036,False,False,False,False,False,False,False,True,True,,False,True,False,True
+781,DATA,2020EPJP..135..350B,2020/04,BBN_PRED_NEW,2.8485,0.1715,0.1715,,"f(Q,T) Gravity",,,,,,,2020,2020.2916666666667,0.1715,False,False,False,False,False,False,False,True,True,,False,True,False,True
+782,DATA,2020EPJP..135..350B,2020/04,BBN_PRED_NEW,2.6,0.16,0.16,,Standard BBN,,,,,,,2020,2020.2916666666667,0.16,False,False,False,False,False,False,False,True,True,,False,True,False,True
+783,DATA,2020A%26A...641A...6P,2020/09,BBN_PRED_NEW,2.587,0.13,0.13,"95%, TT,TE,EE+lowE", ,,,,,,,2020,2020.7083333333333,0.13,False,False,False,False,False,False,False,True,True,,False,True,False,True
+784,DATA,2020A%26A...641A...6P,2020/09,BBN_PRED_NEW,2.455,0.081,0.08,"95%, TT,TE,EE+lowE", ,,,,,,,2020,2020.7083333333333,0.0805,True,False,False,False,False,False,False,True,True,,False,True,False,True
+785,DATA,2020A%26A...641A...6P,2020/09,BBN_PRED_NEW,2.439,0.082,0.081,"95%, TT,TE,EE+lowE","95%, TT,TE,EE+lowE",,,,,,,2020,2020.7083333333333,0.0815,True,False,False,False,False,False,False,True,True,,False,True,False,True
+792,DATA,2020Natur.587..210M,2020/11,BBN_PRED_NEW,2.52,0.07,0.07,,Based on Planck Collaboration+2015,,,,,,,2020,2020.875,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+800,DATA,2021JCAP...04..020P,2021/04,BBN_PRED_NEW,2.54,0.07,0.07,,PArthENoPE2.1,,,,,,,2021,2021.2916666666667,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+798,DATA,2021MNRAS.502.2474P,2021/00,BBN_PRED_NEW,2.439,0.037,0.037,,,,,,,,,2021,2021.5,0.037,False,False,False,False,False,False,False,True,True,,False,True,False,True
+812,DATA,2022IJMPA..3750017B,2022/02,BBN_PRED_NEW,2.8756,0.1715,0.1715,,"f(Q,T) Gravity",,,,,,,2022,2022.125,0.1715,False,False,False,False,False,False,False,True,True,,False,True,False,True
+813,DATA,2022IJMPA..3750017B,2022/02,BBN_PRED_NEW,2.6,0.16,0.16,,ΛCMD,,,,,,,2022,2022.125,0.16,False,False,False,False,False,False,False,True,True,,False,True,False,True
+816,DATA,2022arXiv220906672F,2022/09,BBN_PRED_NEW,2.438,0.037,0.037,,,,,,,,,2022,2022.7083333333333,0.037,False,False,False,False,False,False,False,True,True,,False,True,False,True
+901,DATA,2024PhLB..85538845A,2024/08,BBN_PRED_NEW,2.692,0.177,0.07,,,,,,,,,2024,2024.625,0.1235,True,False,False,False,False,False,False,True,True,,False,True,False,True
+907,DATA,2025PhRvD.111l3522S,2025/06,BBN_PRED_NEW,2.527,0.068,0.068,,"Planck/BBN, PArthENoPE",,,,,,,2025,2025.4583333333333,0.068,False,False,False,False,False,False,False,True,True,,False,True,False,True
+910,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.3231,0.6213,0.6213,,,,,,,,,2025,2025.7916666666667,0.6213,False,False,False,False,False,False,False,True,True,,False,True,False,True
+911,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.3484,0.5353,0.5353,,,,,,,,,2025,2025.7916666666667,0.5353,False,False,False,False,False,False,False,True,True,,False,True,False,True
+912,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5309,0.1005,0.1005,,,,,,,,,2025,2025.7916666666667,0.1005,False,False,False,False,False,False,False,True,True,,False,True,False,True
+913,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5302,0.0144,0.0144,,,,,,,,,2025,2025.7916666666667,0.0144,False,False,False,False,False,False,False,True,True,,False,True,False,True
+914,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5303,0.0139,0.0139,,,,,,,,,2025,2025.7916666666667,0.0139,False,False,False,False,False,False,False,True,True,,False,True,False,True
+915,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5281,0.0589,0.0589,,,,,,,,,2025,2025.7916666666667,0.0589,False,False,False,False,False,False,False,True,True,,False,True,False,True
+916,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5318,0.0002,0.0002,,,,,,,,,2025,2025.7916666666667,0.0002,False,False,False,False,False,False,False,True,True,,False,True,False,True
+917,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.5314,0.0012,0.0012,,,,,,,,,2025,2025.7916666666667,0.0012,False,False,False,False,False,False,False,True,True,,False,True,False,True
+918,DATA,2025EPJC...85.1092M,2025/10,BBN_PRED_NEW,2.539,0.0001,0.0001,,,,,,,,,2025,2025.7916666666667,0.0001,False,False,False,False,False,False,False,True,True,,False,True,False,True
+919,DATA,2025arXiv251100157E,2025/10,BBN_PRED_NEW,2.51,0.07,0.07,,Planck/BBN,,,,,,,2025,2025.7916666666667,0.07,False,False,False,False,False,False,False,True,True,,False,True,False,True
+920,DATA,2025arXiv251100157E,2025/10,BBN_PRED_NEW,2.48,0.08,0.08,,Planck/BBN,,,,,,,2025,2025.7916666666667,0.08,False,False,False,False,False,False,False,True,True,,False,True,False,True
+921,DATA,2025arXiv251100157E,2025/10,BBN_PRED_NEW,2.44,0.04,0.04,,Planck/BBN,,,,,,,2025,2025.7916666666667,0.04,False,False,False,False,False,False,False,True,True,,False,True,False,True
+922,DATA,2025EPJC...85.1314M,2025/11,BBN_PRED_NEW,2.5737,0.6646,0.6646,,"Planck/BBN, PRyMordial",,,,,,,2025,2025.875,0.6646,False,False,False,False,False,False,False,True,True,,False,True,False,True
+923,DATA,2025EPJC...85.1314M,2025/11,BBN_PRED_NEW,2.3535,0.3983,0.3983,,"Planck/BBN, PRyMordial",,,,,,,2025,2025.875,0.3983,False,False,False,False,False,False,False,True,True,,False,True,False,True
+924,DATA,2025EPJC...85.1314M,2025/11,BBN_PRED_NEW,2.2036,0.2206,0.2206,,"Planck/BBN, PRyMordial",,,,,,,2025,2025.875,0.2206,False,False,False,False,False,False,False,True,True,,False,True,False,True
+926,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.415,0.019,0.019,,Standard BBN,,,,,,,2025,2025.875,0.019,False,False,False,False,False,False,False,True,True,,False,True,False,True
+927,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.413,0.019,0.019,,Standard BBN,,,,,,,2025,2025.875,0.019,False,False,False,False,False,False,False,True,True,,False,True,False,True
+928,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.48,0.02,0.02,,Standard BBN,,,,,,,2025,2025.875,0.02,False,False,False,False,False,False,False,True,True,,False,True,False,True
+929,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.384,0.029,0.029,,ΛCDM+N_eff,,,,,,,2025,2025.875,0.029,False,False,False,False,False,False,False,True,True,,False,True,False,True
+930,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.383,0.029,0.029,,ΛCDM+N_eff,,,,,,,2025,2025.875,0.029,False,False,False,False,False,False,False,True,True,,False,True,False,True
+931,DATA,2025JCAP...11..063C,2025/11,BBN_PRED_NEW,2.455,0.028,0.028,,ΛCDM+N_eff,,,,,,,2025,2025.875,0.028,False,False,False,False,False,False,False,True,True,,False,True,False,True
+946,DATA,2026arXiv260416600L,2026/04,BBN_PRED_NEW,2.442,0.04,0.04,,Planck/BBN,,,,,,,2026,2026.2916666666667,0.04,False,False,False,False,False,False,False,True,True,,True,True,False,True
+948,DATA,2026arXiv260416600L,2026/04,BBN_PRED_NEW,2.512,0.042,0.042,,"Planck/BBN, PArthENoPE",,,,,,,2026,2026.2916666666667,0.042,False,False,False,False,False,False,False,True,True,,False,True,False,True
+949,DATA,2026arXiv260416600L,2026/04,BBN_PRED_NEW,2.444,0.037,0.037,,"Planck/BBN, PRIMAT",,,,,,,2026,2026.2916666666667,0.037,False,False,False,False,False,False,False,True,True,,False,True,False,True
+954,DATA,2026arXiv260416600L,2026/04,BBN_PRED_NEW,2.442,0.04,0.04,,,,,,,,,2026,2026.2916666666667,0.04,False,False,False,False,False,False,False,True,True,,True,True,False,True
+955,DATA,2026arXiv260416600L,2026/04,BBN_PRED_NEW,2.52,0.104,0.104,,PRyMordial/YOF,,,,,,,2026,2026.2916666666667,0.104,False,False,False,False,False,False,False,True,True,,False,True,False,True

@@ -1,0 +1,6 @@
+{
+    "absorber_Ngt10_median_std_OBS_INDIV_ALL": 6.149851601890465,
+    "absorber_Ngt10_median_iqr_OBS_INDIV_ALL": 1.0700000000000003,
+    "provenance_NEW_median_std": 0.033501243758005984,
+    "methodological_note": "Descriptive between-group spread only; unlike Helium's independent observational tracers, D/H provenance categories and pooled absorbers share underlying observations and are not statistically independent."
+}

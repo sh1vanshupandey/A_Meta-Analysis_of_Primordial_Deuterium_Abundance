@@ -1,0 +1,14 @@
+{
+    "total_clean_weighted": 825,
+    "figures_generated": 9,
+    "formats": [
+        "png (300 dpi)",
+        "pdf",
+        "eps"
+    ],
+    "benchmarks": {
+        "PDG_2025": 2.508,
+        "Cooke_2014": 2.53,
+        "Cooke_2014_err": 0.04
+    }
+}

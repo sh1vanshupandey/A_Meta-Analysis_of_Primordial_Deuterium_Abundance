@@ -1,0 +1,658 @@
+{
+    "subsets": {
+        "OBS_INDIV_NEW": {
+            "subset": "OBS_INDIV_NEW",
+            "N": 75,
+            "N_weighted": 75,
+            "mean": 4.398904,
+            "sigma_mean": 0.6543540132644884,
+            "weighted_mean": 2.469694535340446,
+            "sigma_weighted": 0.014309719682006589,
+            "median": 2.608,
+            "sigma_minus": 0.028000000000000025,
+            "sigma_plus": 0.01200000000000001,
+            "gott_lower_bound": 2.58,
+            "gott_upper_bound": 2.62,
+            "gott_actual_coverage": 0.6443007609185125,
+            "sigma_med_RD": 0.825633831943328,
+            "std": 5.705033170840394,
+            "variance": 32.54740348038919,
+            "iqr": 0.9049999999999998,
+            "mad": 0.3080000000000003,
+            "min": 0.0708,
+            "max": 30.0,
+            "chi2": 1443.7518328661076,
+            "chi2_reduced": 19.510159903596048,
+            "birge_ratio": 4.41703066591076,
+            "weight_top1_share": 0.22752008597511864,
+            "weight_top3_share": 0.391334547877204,
+            "weight_top5_share": 0.5551490097792894,
+            "weight_top10_share": 0.7447227255750796,
+            "n_eff_weights": 11.222281752570886,
+            "wm_excl_top1": 2.425424760009083,
+            "sigma_wm_excl_top1": 0.0162812418816795,
+            "wm_excl_top5": 2.318025726418071,
+            "sigma_wm_excl_top5": 0.02145476912696756,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2017Univ....3...44R",
+                    "year": 2017,
+                    "category": "OBS_INDIV_NEW",
+                    "y_D": 2.62,
+                    "sigma_sym": 0.03,
+                    "absorber_system_canonical": "PKS1937\u2013101",
+                    "weight_frac": 0.22752008597511864
+                },
+                {
+                    "bibcode": "2014ApJ...781...31C",
+                    "year": 2014,
+                    "category": "OBS_INDIV_NEW",
+                    "y_D": 2.51,
+                    "sigma_sym": 0.05,
+                    "absorber_system_canonical": "J1419+0829",
+                    "weight_frac": 0.0819072309510427
+                },
+                {
+                    "bibcode": "2012MNRAS.425.2477P",
+                    "year": 2012,
+                    "category": "OBS_INDIV_NEW",
+                    "y_D": 2.535,
+                    "sigma_sym": 0.05,
+                    "absorber_system_canonical": "J1419+0829",
+                    "weight_frac": 0.0819072309510427
+                },
+                {
+                    "bibcode": "2017MNRAS.468.3239R",
+                    "year": 2017,
+                    "category": "OBS_INDIV_NEW",
+                    "y_D": 2.62,
+                    "sigma_sym": 0.05,
+                    "absorber_system_canonical": "PKS1937\u2013101",
+                    "weight_frac": 0.0819072309510427
+                },
+                {
+                    "bibcode": "2017MNRAS.468.3239R",
+                    "year": 2017,
+                    "category": "OBS_INDIV_NEW",
+                    "y_D": 2.62,
+                    "sigma_sym": 0.05,
+                    "absorber_system_canonical": "PKS1937\u2013101",
+                    "weight_frac": 0.0819072309510427
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "PKS1937\u2013101",
+                    "count": 23,
+                    "total_weight_frac": 0.5233983793127622
+                },
+                {
+                    "abs_grp": "J1419+0829",
+                    "count": 2,
+                    "total_weight_frac": 0.1638144619020854
+                },
+                {
+                    "abs_grp": "J1332+0052",
+                    "count": 2,
+                    "total_weight_frac": 0.04831899785058323
+                },
+                {
+                    "abs_grp": "Q1243+307",
+                    "count": 3,
+                    "total_weight_frac": 0.04633980526595273
+                },
+                {
+                    "abs_grp": "J1358+0349",
+                    "count": 1,
+                    "total_weight_frac": 0.04178940354645036
+                }
+            ]
+        },
+        "OBS_COMP_NEW": {
+            "subset": "OBS_COMP_NEW",
+            "N": 66,
+            "N_weighted": 66,
+            "mean": 2.972863636363636,
+            "sigma_mean": 0.23492892159780038,
+            "weighted_mean": 2.542892558594927,
+            "sigma_weighted": 0.002304701745495543,
+            "median": 2.5460000000000003,
+            "sigma_minus": 0.006000000000000227,
+            "sigma_plus": 0.0039999999999995595,
+            "gott_lower_bound": 2.54,
+            "gott_upper_bound": 2.55,
+            "gott_actual_coverage": 0.7321883351534129,
+            "sigma_med_RD": 0.2966960149069165,
+            "std": 1.9231968648890008,
+            "variance": 3.698686181118881,
+            "iqr": 0.4520000000000004,
+            "mad": 0.07850000000000001,
+            "min": 2.2,
+            "max": 18.0,
+            "chi2": 178.25795899030888,
+            "chi2_reduced": 2.7424301383124443,
+            "birge_ratio": 1.6560284231595919,
+            "weight_top1_share": 0.8498640217104324,
+            "weight_top3_share": 0.8723647618685645,
+            "weight_top5_share": 0.8893620423027732,
+            "weight_top10_share": 0.9277669212490769,
+            "n_eff_weights": 1.38251298859269,
+            "wm_excl_top1": 2.5366237440373096,
+            "sigma_wm_excl_top1": 0.005948018924773998,
+            "wm_excl_top5": 2.534417552027215,
+            "sigma_wm_excl_top5": 0.006928873867334978,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2018PASP..130k4001P",
+                    "year": 2018,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.544,
+                    "sigma_sym": 0.0025,
+                    "absorber_system_canonical": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "weight_frac": 0.8498640217104324
+                },
+                {
+                    "bibcode": "2017Univ....3...44R",
+                    "year": 2017,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.55,
+                    "sigma_sym": 0.02,
+                    "absorber_system_canonical": "Q1009+2956, Q2206\u2013199, Q1243+307, J1134+5742, J1419+0829, HS0105+1619, Q0913+072, J1358+6522, J1558\u20130031, PKS1937\u2013101 (2), J1358+0349, PKS1937\u2013101",
+                    "weight_frac": 0.013279125339225506
+                },
+                {
+                    "bibcode": "2024MNRAS.528.4068K",
+                    "year": 2024,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.533,
+                    "sigma_sym": 0.024,
+                    "absorber_system_canonical": "Q0347-383, Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, PKS1937\u2013101 (2), HS0105+1619, J1134+5742, J1332+0052, J1337+3152, J1358+0349, J1358+6522, J1419+0829 (2), J1444+2919, J1558\u20130031, CTQ247",
+                    "weight_frac": 0.009221614818906602
+                },
+                {
+                    "bibcode": "2018PASP..130k4001P",
+                    "year": 2018,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.544,
+                    "sigma_sym": 0.025,
+                    "absorber_system_canonical": "HS0105+1619, J0407\u20134410, Q0913+072, Q1009+2956, J1134+5742, Q1243+307, J1358+0349, J1358+6522, J1419+0829, J1444+2919, J1558\u20130031, PKS1937\u2013101 (2), PKS1937\u2013101",
+                    "weight_frac": 0.008498640217104322
+                },
+                {
+                    "bibcode": "2023spfi.confE..33K",
+                    "year": 2023,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.541,
+                    "sigma_sym": 0.025,
+                    "absorber_system_canonical": "unspecified",
+                    "weight_frac": 0.008498640217104322
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "count": 1,
+                    "total_weight_frac": 0.8498640217104324
+                },
+                {
+                    "abs_grp": "Q1009+2956, Q2206\u2013199, Q1243+307, J1134+5742, J1419+0829, HS0105+1619, Q0913+072, J1358+6522, J1558\u20130031, PKS1937\u2013101 (2), J1358+0349, PKS1937\u2013101",
+                    "count": 4,
+                    "total_weight_frac": 0.025266586429768177
+                },
+                {
+                    "abs_grp": "HS0105+1619, J0407\u20134410, Q0913+072, Q1009+2956, J1134+5742, Q1243+307, J1358+0349, J1358+6522, J1419+0829, J1444+2919, J1558\u20130031, PKS1937\u2013101 (2), PKS1937\u2013101",
+                    "count": 4,
+                    "total_weight_frac": 0.01959275996935428
+                },
+                {
+                    "abs_grp": "PKS1937\u2013101",
+                    "count": 4,
+                    "total_weight_frac": 0.013779895158859457
+                },
+                {
+                    "abs_grp": "J1201+0116, J0744+2059, HS0105+1619, HS0105+1619 (2), Q0347\u2013383, J0407\u20134410, Q0913+072, Q0913+072, Q1009+2956, J1134+5742, Q1243+307, J1337+3152, J1358+6522, J1419+0829, J1419+0829 (2), J1444+2919, J1558\u20130031, J1558\u20130031 (2), PKS1937\u2013101 (2), PKS1937\u2013101 (2), PKS1937\u2013101, Q2206\u2013199",
+                    "count": 6,
+                    "total_weight_frac": 0.01212947162298993
+                }
+            ]
+        },
+        "BBN_PRED_NEW": {
+            "subset": "BBN_PRED_NEW",
+            "N": 82,
+            "N_weighted": 82,
+            "mean": 2.571586585365854,
+            "sigma_mean": 0.01898535322316427,
+            "weighted_mean": 2.5383165138846127,
+            "sigma_weighted": 8.87955885434985e-05,
+            "median": 2.5549999999999997,
+            "sigma_minus": 0.024099999999999788,
+            "sigma_plus": 0.03200000000000047,
+            "gott_lower_bound": 2.5309,
+            "gott_upper_bound": 2.587,
+            "gott_actual_coverage": 0.6797066363619859,
+            "sigma_med_RD": 0.023941041357653448,
+            "std": 0.1729776626999411,
+            "variance": 0.029921271793134602,
+            "iqr": 0.1807500000000002,
+            "mad": 0.09350000000000014,
+            "min": 2.2036,
+            "max": 3.5,
+            "chi2": 10839.350732056662,
+            "chi2_reduced": 133.8191448402057,
+            "birge_ratio": 11.568022512089337,
+            "weight_top1_share": 0.7884656544786282,
+            "weight_top3_share": 0.9934667246430715,
+            "weight_top5_share": 0.9994349716109999,
+            "weight_top10_share": 0.9997890981066438,
+            "n_eff_weights": 1.5137171698117828,
+            "wm_excl_top1": 2.535768911858251,
+            "sigma_wm_excl_top1": 0.00019306384203518303,
+            "wm_excl_top5": 2.57430036512692,
+            "sigma_wm_excl_top5": 0.0037355646389616777,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.539,
+                    "sigma_sym": 0.0001,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.7884656544786282
+                },
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.5318,
+                    "sigma_sym": 0.0002,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.19711641361965704
+                },
+                {
+                    "bibcode": "2017EPJWC.14601008P",
+                    "year": 2017,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.629,
+                    "sigma_sym": 0.001,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.00788465654478628
+                },
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.5314,
+                    "sigma_sym": 0.0012,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.005475455933879363
+                },
+                {
+                    "bibcode": "2017EPJWC.14601008P",
+                    "year": 2017,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.636,
+                    "sigma_sym": 0.004,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.0004927910340491425
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "UNSPECIFIED",
+                    "count": 82,
+                    "total_weight_frac": 0.9999999999999999
+                }
+            ]
+        },
+        "OBS_INDIV_ALL": {
+            "subset": "OBS_INDIV_ALL",
+            "N": 457,
+            "N_weighted": 457,
+            "mean": 5.24839124726477,
+            "sigma_mean": 0.5064417446116618,
+            "weighted_mean": 2.5279824456580378,
+            "sigma_weighted": 0.00606637593451066,
+            "median": 2.58,
+            "sigma_minus": 0.0,
+            "sigma_plus": 0.028000000000000025,
+            "gott_lower_bound": 2.58,
+            "gott_upper_bound": 2.608,
+            "gott_actual_coverage": 0.6965800741775392,
+            "sigma_med_RD": 0.6354261936334185,
+            "std": 10.838352582247738,
+            "variance": 117.46988669711621,
+            "iqr": 1.35,
+            "mad": 0.54,
+            "min": 0.0708,
+            "max": 200.0,
+            "chi2": 3398.5739321474257,
+            "chi2_reduced": 7.453013009095232,
+            "birge_ratio": 2.7300206975580297,
+            "weight_top1_share": 0.09200229244702522,
+            "weight_top3_share": 0.1737821079554921,
+            "weight_top5_share": 0.25556192346395895,
+            "weight_top10_share": 0.35878622392797943,
+            "n_eff_weights": 43.04269852982769,
+            "wm_excl_top1": 2.5298045055713865,
+            "sigma_wm_excl_top1": 0.006366297713436681,
+            "wm_excl_top5": 2.5332219680469015,
+            "sigma_wm_excl_top5": 0.0070309665367928416,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2015MNRAS.447.2925R",
+                    "year": 2015,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.51,
+                    "sigma_sym": 0.02,
+                    "absorber_system_canonical": "J1419+0829",
+                    "weight_frac": 0.09200229244702522
+                },
+                {
+                    "bibcode": "2017Univ....3...44R",
+                    "year": 2017,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.55,
+                    "sigma_sym": 0.03,
+                    "absorber_system_canonical": "J1358+0349",
+                    "weight_frac": 0.040889907754233436
+                },
+                {
+                    "bibcode": "2024ApJ...970...91T",
+                    "year": 2024,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.527,
+                    "sigma_sym": 0.03,
+                    "absorber_system_canonical": "Q1243+307",
+                    "weight_frac": 0.040889907754233436
+                },
+                {
+                    "bibcode": "2015MNRAS.447.2925R",
+                    "year": 2015,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.58,
+                    "sigma_sym": 0.03,
+                    "absorber_system_canonical": "J1358+6522",
+                    "weight_frac": 0.040889907754233436
+                },
+                {
+                    "bibcode": "2015MNRAS.447.2925R",
+                    "year": 2015,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.4,
+                    "sigma_sym": 0.03,
+                    "absorber_system_canonical": "J1558\u20130031",
+                    "weight_frac": 0.040889907754233436
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "J1419+0829",
+                    "count": 13,
+                    "total_weight_frac": 0.2660919195434789
+                },
+                {
+                    "abs_grp": "PKS1937\u2013101",
+                    "count": 97,
+                    "total_weight_frac": 0.1981153342633626
+                },
+                {
+                    "abs_grp": "J1358+6522",
+                    "count": 12,
+                    "total_weight_frac": 0.1148338817563278
+                },
+                {
+                    "abs_grp": "J1358+0349",
+                    "count": 7,
+                    "total_weight_frac": 0.08595225507522537
+                },
+                {
+                    "abs_grp": "Q1243+307",
+                    "count": 24,
+                    "total_weight_frac": 0.08182771997677174
+                }
+            ]
+        },
+        "OBS_ALL_CLEAN": {
+            "subset": "OBS_ALL_CLEAN",
+            "N": 689,
+            "N_weighted": 689,
+            "mean": 4.4862754716981135,
+            "sigma_mean": 0.34027346340723114,
+            "weighted_mean": 2.5432060164161556,
+            "sigma_weighted": 0.0014951119875642935,
+            "median": 2.58,
+            "sigma_minus": 0.0,
+            "sigma_plus": 0.020000000000000018,
+            "gott_lower_bound": 2.58,
+            "gott_upper_bound": 2.6,
+            "gott_actual_coverage": 0.6780793097262742,
+            "sigma_med_RD": 0.42677936396225313,
+            "std": 8.93826207514991,
+            "variance": 79.89252892406316,
+            "iqr": 0.7999999999999998,
+            "mad": 0.23999999999999977,
+            "min": 0.0708,
+            "max": 200.0,
+            "chi2": 4053.164706079847,
+            "chi2_reduced": 5.891227770464893,
+            "birge_ratio": 2.4271851537253792,
+            "weight_top1_share": 0.35765757685735233,
+            "weight_top3_share": 0.7209035533531007,
+            "weight_top5_share": 0.7303727860737164,
+            "weight_top10_share": 0.74855992223023,
+            "n_eff_weights": 3.898472242408831,
+            "wm_excl_top1": 2.5422071226822176,
+            "sigma_wm_excl_top1": 0.0018654792417248148,
+            "wm_excl_top5": 2.5404674307424235,
+            "sigma_wm_excl_top5": 0.0028793327799950365,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2018PASP..130k4001P",
+                    "year": 2018,
+                    "category": "OBS_COMP_REV",
+                    "y_D": 2.545,
+                    "sigma_sym": 0.0025,
+                    "absorber_system_canonical": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "weight_frac": 0.35765757685735233
+                },
+                {
+                    "bibcode": "2018PASP..130k4001P",
+                    "year": 2018,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.544,
+                    "sigma_sym": 0.0025,
+                    "absorber_system_canonical": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "weight_frac": 0.35765757685735233
+                },
+                {
+                    "bibcode": "2017Univ....3...44R",
+                    "year": 2017,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.55,
+                    "sigma_sym": 0.02,
+                    "absorber_system_canonical": "Q1009+2956, Q2206\u2013199, Q1243+307, J1134+5742, J1419+0829, HS0105+1619, Q0913+072, J1358+6522, J1558\u20130031, PKS1937\u2013101 (2), J1358+0349, PKS1937\u2013101",
+                    "weight_frac": 0.00558839963839613
+                },
+                {
+                    "bibcode": "2015MNRAS.447.2925R",
+                    "year": 2015,
+                    "category": "OBS_INDIV_REV",
+                    "y_D": 2.51,
+                    "sigma_sym": 0.02,
+                    "absorber_system_canonical": "J1419+0829",
+                    "weight_frac": 0.00558839963839613
+                },
+                {
+                    "bibcode": "2024MNRAS.528.4068K",
+                    "year": 2024,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.533,
+                    "sigma_sym": 0.024,
+                    "absorber_system_canonical": "Q0347-383, Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, PKS1937\u2013101 (2), HS0105+1619, J1134+5742, J1332+0052, J1337+3152, J1358+0349, J1358+6522, J1419+0829 (2), J1444+2919, J1558\u20130031, CTQ247",
+                    "weight_frac": 0.0038808330822195348
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "count": 4,
+                    "total_weight_frac": 0.7224683052518517
+                },
+                {
+                    "abs_grp": "Q0913+072, Q1243+307, HS0105+1619, J1358+0349, J1358+6522, J1419+0829 (2), J1558\u20130031",
+                    "count": 19,
+                    "total_weight_frac": 0.04411990083404039
+                },
+                {
+                    "abs_grp": "Q0913+072, Q1009+2956, Q1243+307, PKS1937\u2013101, PKS1937\u2013101 (2), HS0105+1619, J1358+0349, J1358+6522, J1419+0829 (2), J1444+2919, J1558\u20130031",
+                    "count": 15,
+                    "total_weight_frac": 0.03825325501715079
+                },
+                {
+                    "abs_grp": "PKS1937\u2013101",
+                    "count": 103,
+                    "total_weight_frac": 0.022608034967589386
+                },
+                {
+                    "abs_grp": "Q0913+072, HS0105+1619, J1358+6522, J1419+0829 (2), J1558\u20130031",
+                    "count": 15,
+                    "total_weight_frac": 0.020956498643985487
+                }
+            ]
+        },
+        "ALL_CLEAN_WEIGHTED": {
+            "subset": "ALL_CLEAN_WEIGHTED",
+            "N": 825,
+            "N_weighted": 825,
+            "mean": 4.166932,
+            "sigma_mean": 0.28528685459776904,
+            "weighted_mean": 2.538326126680154,
+            "sigma_weighted": 8.863367841478235e-05,
+            "median": 2.58,
+            "sigma_minus": 0.03000000000000025,
+            "sigma_plus": 0.0,
+            "gott_lower_bound": 2.55,
+            "gott_upper_bound": 2.58,
+            "gott_actual_coverage": 0.6703553182489717,
+            "sigma_med_RD": 0.3577709446793969,
+            "std": 8.19921176834422,
+            "variance": 67.22707362215436,
+            "iqr": 0.7200000000000002,
+            "mad": 0.18000000000000016,
+            "min": 0.0708,
+            "max": 200.0,
+            "chi2": 15002.337476409377,
+            "chi2_reduced": 18.206720238360894,
+            "birge_ratio": 4.266933352931693,
+            "weight_top1_share": 0.7855928949335053,
+            "weight_top3_share": 0.9898470476162167,
+            "weight_top5_share": 0.9965595024629263,
+            "weight_top10_share": 0.9985817373832871,
+            "n_eff_weights": 1.5248007791145606,
+            "wm_excl_top1": 2.5358570382980696,
+            "sigma_wm_excl_top1": 0.00019141641888711128,
+            "wm_excl_top5": 2.558862647460503,
+            "sigma_wm_excl_top5": 0.0015110824019916168,
+            "top5_weighted_records": [
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.539,
+                    "sigma_sym": 0.0001,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.7855928949335053
+                },
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.5318,
+                    "sigma_sym": 0.0002,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.19639822373337631
+                },
+                {
+                    "bibcode": "2017EPJWC.14601008P",
+                    "year": 2017,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.629,
+                    "sigma_sym": 0.001,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.007855928949335053
+                },
+                {
+                    "bibcode": "2025EPJC...85.1092M",
+                    "year": 2025,
+                    "category": "BBN_PRED_NEW",
+                    "y_D": 2.5314,
+                    "sigma_sym": 0.0012,
+                    "absorber_system_canonical": NaN,
+                    "weight_frac": 0.00545550621481601
+                },
+                {
+                    "bibcode": "2018PASP..130k4001P",
+                    "year": 2018,
+                    "category": "OBS_COMP_NEW",
+                    "y_D": 2.544,
+                    "sigma_sym": 0.0025,
+                    "absorber_system_canonical": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "weight_frac": 0.0012569486318936085
+                }
+            ],
+            "top5_absorber_weights": [
+                {
+                    "abs_grp": "UNSPECIFIED",
+                    "count": 146,
+                    "total_weight_frac": 0.9964849021093722
+                },
+                {
+                    "abs_grp": "Q0913+072, Q1009+2956, Q1243+307, Q2206\u2013199, PKS1937\u2013101, HS0105+1619, J0407\u20134410, J1134+5742, J1337+3152, J1358+0350, J1358+6522, J1419+0829, J1444+2929, J1558\u20130031",
+                    "count": 4,
+                    "total_weight_frac": 0.0025390362364250893
+                },
+                {
+                    "abs_grp": "Q0913+072, Q1243+307, HS0105+1619, J1358+0349, J1358+6522, J1419+0829 (2), J1558\u20130031",
+                    "count": 19,
+                    "total_weight_frac": 0.00015505459014711974
+                },
+                {
+                    "abs_grp": "Q0913+072, Q1009+2956, Q1243+307, PKS1937\u2013101, PKS1937\u2013101 (2), HS0105+1619, J1358+0349, J1358+6522, J1419+0829 (2), J1444+2919, J1558\u20130031",
+                    "count": 15,
+                    "total_weight_frac": 0.00013443690185951828
+                },
+                {
+                    "abs_grp": "PKS1937\u2013101",
+                    "count": 103,
+                    "total_weight_frac": 7.945347858140915e-05
+                }
+            ]
+        }
+    },
+    "unweighted_inclusion_sensitivity": {
+        "OBS_INDIV_NEW": {
+            "N_unweighted": 79,
+            "AM_unweighted": 4.826807594936709,
+            "sigma_AM_unweighted": 0.7010872292938336,
+            "Median_unweighted": 2.608,
+            "sigma_minus_unweighted": 0.028000000000000025,
+            "sigma_plus_unweighted": 0.01200000000000001
+        },
+        "OBS_COMP_NEW": {
+            "N_unweighted": 66,
+            "AM_unweighted": 2.972863636363636,
+            "sigma_AM_unweighted": 0.23492892159780038,
+            "Median_unweighted": 2.5460000000000003,
+            "sigma_minus_unweighted": 0.006000000000000227,
+            "sigma_plus_unweighted": 0.0039999999999995595
+        },
+        "BBN_PRED_NEW": {
+            "N_unweighted": 94,
+            "AM_unweighted": 2.5693414893617024,
+            "sigma_AM_unweighted": 0.016719095149562737,
+            "Median_unweighted": 2.5425,
+            "sigma_minus_unweighted": 0.00550000000000006,
+            "sigma_plus_unweighted": 0.031200000000000117
+        }
+    }
+}

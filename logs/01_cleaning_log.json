@@ -1,0 +1,34 @@
+{
+    "python_version": [
+        "3.14.4",
+        "(main,",
+        "Aug",
+        "20",
+        "2026,",
+        "10:41:58)",
+        "[GCC",
+        "15.2.0]"
+    ],
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "raw_total_rows": 1070,
+    "bibliography_rows": 113,
+    "data_rows": 957,
+    "usable_unweighted_rows": 880,
+    "usable_weighted_rows": 825,
+    "excluded_from_weighted_rows": 132,
+    "limit_rows": 77,
+    "zero_error_rows": 131,
+    "asymmetric_error_rows_all": 216,
+    "exact_subset_duplicate_rows": 35,
+    "year_min": 1994,
+    "year_max": 2026,
+    "clean_weighted_by_category": {
+        "OBS_INDIV_REV": 382,
+        "OBS_COMP_REV": 166,
+        "BBN_PRED_NEW": 82,
+        "OBS_INDIV_NEW": 75,
+        "OBS_COMP_NEW": 66,
+        "BBN_PRED_REV": 54
+    }
+}
