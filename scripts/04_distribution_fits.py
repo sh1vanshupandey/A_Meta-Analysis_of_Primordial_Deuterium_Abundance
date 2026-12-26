@@ -1,14 +1,5 @@
 """
-================================================================================
-Primordial Deuterium Meta-Analysis Project
-
-File    : scripts/04_distribution_fits.py
-Purpose : Fit zero-centered (floc=0) Gaussian, Laplace, Cauchy, and
-          Student's-t distributions via Maximum Likelihood Estimation (MLE)
-          to the symmetrized normalized residuals of each provenance-separated
-          subset. Generates PDF fit overlay plots (PNG + PDF) and exports
-          parameter summary tables.
-================================================================================
+04_distribution_fits.py
 """
 
 import os
@@ -56,13 +47,9 @@ def fit_distributions(residuals: np.ndarray) -> dict:
     with location locked at zero (floc=0) to isolate error scale and tail
     shape.
     """
-
     _, sigma_g = norm.fit(residuals, floc=0)
-
     _, scale_l = laplace.fit(residuals, floc=0)
-
     _, scale_c = cauchy.fit(residuals, floc=0)
-
     nu_t, _, scale_t = student_t.fit(residuals, floc=0)
 
     return {
@@ -89,97 +76,6 @@ def fit_distributions(residuals: np.ndarray) -> dict:
     }
 
 
-def compute_loglik_aic(
-    residuals: np.ndarray,
-    params: dict
-) -> dict:
-    """
-    Compute log-likelihood and AIC for each zero-centered fitted model.
-    """
-
-    out = {}
-    n = len(residuals)
-
-    for dist_name, p in params.items():
-
-        s = p["scale"]
-
-        if dist_name == "Gaussian":
-
-            ll = float(
-                np.sum(
-                    norm.logpdf(
-                        residuals,
-                        loc=0,
-                        scale=s
-                    )
-                )
-            )
-
-            k = 1
-
-        elif dist_name == "Laplace":
-
-            ll = float(
-                np.sum(
-                    laplace.logpdf(
-                        residuals,
-                        loc=0,
-                        scale=s
-                    )
-                )
-            )
-
-            k = 1
-
-        elif dist_name == "Cauchy":
-
-            ll = float(
-                np.sum(
-                    cauchy.logpdf(
-                        residuals,
-                        loc=0,
-                        scale=s
-                    )
-                )
-            )
-
-            k = 1
-
-        elif dist_name == "Student-t":
-
-            nu = p["nu"]
-
-            ll = float(
-                np.sum(
-                    student_t.logpdf(
-                        residuals,
-                        df=nu,
-                        loc=0,
-                        scale=s
-                    )
-                )
-            )
-
-            k = 2
-
-        else:
-
-            raise ValueError(
-                f"Unknown distribution: {dist_name}"
-            )
-
-        aic = 2 * k - 2 * ll
-
-        out[dist_name] = {
-            "loglik": ll,
-            "aic": float(aic),
-            "n_obs": int(n),
-        }
-
-    return out
-
-
 def plot_distribution_fit(
     residuals: np.ndarray,
     params: dict,
@@ -189,13 +85,9 @@ def plot_distribution_fit(
     """
     Plot histogram of symmetrized residuals with all four fitted PDFs.
     """
-
     fig, ax = plt.subplots(figsize=(9, 6))
 
-    clipped = residuals[
-        (residuals >= -6.0) &
-        (residuals <= 6.0)
-    ]
+    clipped = residuals[(residuals >= -6.0) & (residuals <= 6.0)]
 
     ax.hist(
         clipped,
@@ -264,15 +156,8 @@ def plot_distribution_fit(
 
     clean_res = col_name.replace("Sym_", "")
 
-    ax.set_xlabel(
-        "Symmetrized Error Residual ($N_\\sigma$)",
-        fontsize=11
-    )
-
-    ax.set_ylabel(
-        "Probability Density",
-        fontsize=11
-    )
+    ax.set_xlabel("Symmetrized Error Residual ($N_\\sigma$)", fontsize=11)
+    ax.set_ylabel("Probability Density", fontsize=11)
 
     ax.set_title(
         f"{subset_name}: Zero-Centered Distribution Fits ({clean_res})",
@@ -281,43 +166,26 @@ def plot_distribution_fit(
     )
 
     ax.set_xlim(-6.0, 6.0)
-
-    ax.legend(
-        fontsize=9.5,
-        loc="upper right",
-        frameon=True
-    )
-
-    ax.grid(
-        True,
-        linestyle=":",
-        alpha=0.55
-    )
+    ax.legend(fontsize=9.5, loc="upper right", frameon=True)
+    ax.grid(True, linestyle=":", alpha=0.55)
 
     plt.tight_layout()
 
     out_stem = f"04_fit_{subset_name}_{clean_res}"
 
     plt.savefig(
-        os.path.join(
-            FIG_PNG_DIR,
-            f"{out_stem}.png"
-        ),
+        os.path.join(FIG_PNG_DIR, f"{out_stem}.png"),
         dpi=300
     )
 
     plt.savefig(
-        os.path.join(
-            FIG_PDF_DIR,
-            f"{out_stem}.pdf"
-        )
+        os.path.join(FIG_PDF_DIR, f"{out_stem}.pdf")
     )
 
     plt.close(fig)
 
 
 def main() -> None:
-
     print("=" * 78)
     print("04_distribution_fits.py : Zero-Centered MLE Distribution Fits")
     print("=" * 78)
@@ -325,53 +193,29 @@ def main() -> None:
     all_rows = []
 
     for subset in SUBSETS:
-
         sym_path = os.path.join(
-            RESIDUALS_DIR,
-            f"symmetrized_residuals_{subset}.csv"
+            RESIDUALS_DIR, f"symmetrized_residuals_{subset}.csv"
         )
 
         if not os.path.exists(sym_path):
-
-            print(
-                f"Warning: {sym_path} not found. "
-                f"Skipping {subset}."
-            )
-
+            print(f"Warning: {sym_path} not found. Skipping {subset}.")
             continue
 
         df_sym = pd.read_csv(sym_path)
-
         subset_rows = []
 
         for col in RESIDUAL_COLUMNS:
-
             if col not in df_sym.columns:
                 continue
 
-            residuals = (
-                df_sym[col]
-                .dropna()
-                .to_numpy(dtype=float)
-            )
+            residuals = df_sym[col].dropna().to_numpy(dtype=float)
 
             if len(residuals) < 4:
                 continue
 
             params = fit_distributions(residuals)
 
-            fit_stats = compute_loglik_aic(
-                residuals,
-                params
-            )
-
-            for dist_name in [
-                "Gaussian",
-                "Laplace",
-                "Cauchy",
-                "Student-t",
-            ]:
-
+            for dist_name in ["Gaussian", "Laplace", "Cauchy", "Student-t"]:
                 row = {
                     "Subset": subset,
                     "Residual": col,
@@ -380,8 +224,6 @@ def main() -> None:
                     "Location_fixed": 0.0,
                     "Scale": params[dist_name]["scale"],
                     "Nu": params[dist_name]["nu"],
-                    "LogLik": fit_stats[dist_name]["loglik"],
-                    "AIC": fit_stats[dist_name]["aic"],
                 }
 
                 subset_rows.append(row)
@@ -389,81 +231,32 @@ def main() -> None:
 
             # Generate plots for the three primary *_NEW subsets
 
-            if subset in [
-                "OBS_INDIV_NEW",
-                "OBS_COMP_NEW",
-                "BBN_PRED_NEW",
-            ]:
-
-                plot_distribution_fit(
-                    residuals,
-                    params,
-                    subset,
-                    col
-                )
+            if subset in ["OBS_INDIV_NEW", "OBS_COMP_NEW", "BBN_PRED_NEW"]:
+                plot_distribution_fit(residuals, params, subset, col)
 
         df_sub_out = pd.DataFrame(subset_rows)
 
         df_sub_out.to_csv(
-            os.path.join(
-                DIST_DIR,
-                f"fit_parameters_{subset}.csv"
-            ),
+            os.path.join(DIST_DIR, f"fit_parameters_{subset}.csv"),
             index=False
         )
 
     df_all = pd.DataFrame(all_rows)
 
     df_all.to_csv(
-        os.path.join(
-            TABLES_DIR,
-            "04_distribution_fits_summary.csv"
-        ),
+        os.path.join(TABLES_DIR, "04_distribution_fits_summary.csv"),
         index=False
     )
 
     # Print concise summary for primary subset (OBS_INDIV_NEW)
-    # and all best-AIC models
 
     print("\n--- ZERO-CENTERED MLE FITS: OBS_INDIV_NEW (2N = 150) ---")
 
-    sub_show = df_all[
-        df_all["Subset"] == "OBS_INDIV_NEW"
-    ][
-        [
-            "Residual",
-            "Distribution",
-            "Scale",
-            "Nu",
-            "AIC",
-        ]
+    sub_show = df_all[df_all["Subset"] == "OBS_INDIV_NEW"][
+        ["Residual", "Distribution", "Scale", "Nu"]
     ]
 
-    print(
-        sub_show.to_string(index=False)
-    )
-
-    print("\n--- BEST-AIC MODEL PER SUBSET & RESIDUAL DEFINITION ---")
-
-    best_idx = df_all.groupby(
-        ["Subset", "Residual"]
-    )["AIC"].idxmin()
-
-    best_df = df_all.loc[
-        best_idx,
-        [
-            "Subset",
-            "Residual",
-            "Distribution",
-            "Scale",
-            "Nu",
-            "AIC",
-        ]
-    ]
-
-    print(
-        best_df.to_string(index=False)
-    )
+    print(sub_show.to_string(index=False))
 
     print("\n" + "=" * 78)
     print("04_distribution_fits.py Completed Successfully")

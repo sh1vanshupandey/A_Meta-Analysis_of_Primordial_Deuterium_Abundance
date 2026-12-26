@@ -1,6 +1,5 @@
 """
 02_basic_statistics.py
-
 """
 
 import json
@@ -22,16 +21,12 @@ for d in [RESULTS_DIR, TABLES_DIR, LOGS_DIR]:
     os.makedirs(d, exist_ok=True)
 
 
-def gott_binomial_median_ci(
-    values: np.ndarray,
-    target_cl: float = 0.6827
-) -> dict:
+def gott_binomial_median_ci(values: np.ndarray, target_cl: float = 0.6827) -> dict:
     """
     Compute the sample median and exact Gott et al. (2001) binomial rank
     confidence interval (default 68.27%, i.e., 1-sigma), plus actual discrete
     coverage and Ramakrishnan & Desai (2023) asymptotic median error.
     """
-
     sorted_vals = np.sort(np.asarray(values, dtype=float))
     n = len(sorted_vals)
 
@@ -67,38 +62,21 @@ def gott_binomial_median_ci(
 
     if n <= 1000:
         p_binom = np.array(
-            [
-                comb(n, i, exact=False) * (0.5**n)
-                for i in range(n + 1)
-            ]
+            [comb(n, i, exact=False) * (0.5**n) for i in range(n + 1)]
         )
-
         p_binom = p_binom / p_binom.sum()
 
     else:
         from scipy.stats import norm
 
         i_idx = np.arange(n + 1)
-
-        p_binom = norm.pdf(
-            i_idx,
-            loc=0.5 * n,
-            scale=0.5 * np.sqrt(n)
-        )
-
+        p_binom = norm.pdf(i_idx, loc=0.5 * n, scale=0.5 * np.sqrt(n))
         p_binom = p_binom / p_binom.sum()
 
     cumsum = np.cumsum(p_binom)
 
-    left_idx = int(
-        np.argmin(np.abs(cumsum - alpha / 2.0))
-    )
-
-    right_idx = int(
-        np.argmin(
-            np.abs(cumsum - (1.0 - alpha / 2.0))
-        )
-    )
+    left_idx = int(np.argmin(np.abs(cumsum - alpha / 2.0)))
+    right_idx = int(np.argmin(np.abs(cumsum - (1.0 - alpha / 2.0))))
 
     left_idx = max(0, min(left_idx, n - 1))
     right_idx = max(0, min(right_idx, n - 1))
@@ -109,17 +87,10 @@ def gott_binomial_median_ci(
     sigma_minus = median_val - lower_bound
     sigma_plus = upper_bound - median_val
 
-    actual_area = float(
-        cumsum[right_idx] - cumsum[left_idx]
-    )
+    actual_area = float(cumsum[right_idx] - cumsum[left_idx])
 
-    std_val = float(
-        np.std(sorted_vals, ddof=1)
-    )
-
-    sigma_med_rd = float(
-        std_val * np.sqrt(np.pi / (2.0 * n))
-    )
+    std_val = float(np.std(sorted_vals, ddof=1))
+    sigma_med_rd = float(std_val * np.sqrt(np.pi / (2.0 * n)))
 
     return {
         "median": median_val,
@@ -134,15 +105,11 @@ def gott_binomial_median_ci(
     }
 
 
-def compute_central_estimators(
-    df_sub: pd.DataFrame,
-    label: str
-) -> dict:
+def compute_central_estimators(df_sub: pd.DataFrame, label: str) -> dict:
     """
-    Compute AM, WM, Median (Gott + RD), dispersion metrics (SD, MAD, IQR,
-    reduced chi-square), and inverse-variance weight concentration for a subset.
+    Compute AM, WM, Median (Gott + RD), dispersion metrics (SD, MAD, IQR),
+    and inverse-variance weight concentration for a subset.
     """
-
     y = df_sub["y_D"].dropna().to_numpy(dtype=float)
     n = len(y)
 
@@ -152,30 +119,23 @@ def compute_central_estimators(
 
     sigma_am = (
         float(np.sqrt(np.sum((y - am) ** 2) / (n**2)))
-        if n > 0
-        else np.nan
+        if n > 0 else np.nan
     )
 
     std = (
         float(np.std(y, ddof=1))
-        if n > 1
-        else (0.0 if n == 1 else np.nan)
+        if n > 1 else (0.0 if n == 1 else np.nan)
     )
 
     var = (
         float(np.var(y, ddof=1))
-        if n > 1
-        else (0.0 if n == 1 else np.nan)
+        if n > 1 else (0.0 if n == 1 else np.nan)
     )
 
     if n > 0:
         q25, q75 = np.percentile(y, [25, 75])
         iqr = float(q75 - q25)
-
-        mad = float(
-            np.median(np.abs(y - np.median(y)))
-        )
-
+        mad = float(np.median(np.abs(y - np.median(y))))
     else:
         iqr = np.nan
         mad = np.nan
@@ -190,73 +150,28 @@ def compute_central_estimators(
     n_w = len(w_df)
 
     if n_w > 0:
-
-        w = 1.0 / (
-            w_df["sigma_sym"].to_numpy(dtype=float) ** 2
-        )
-
+        w = 1.0 / (w_df["sigma_sym"].to_numpy(dtype=float) ** 2)
         y_w = w_df["y_D"].to_numpy(dtype=float)
-
         w_sum = float(np.sum(w))
 
-        wm = float(
-            np.sum(y_w * w) / w_sum
-        )
-
-        sigma_wm = float(
-            np.sqrt(1.0 / w_sum)
-        )
-
-        chi2 = float(
-            np.sum(w * ((y_w - wm) ** 2))
-        )
-
-        dof = max(n_w - 1, 1)
-
-        chi2_red = (
-            float(chi2 / dof)
-            if n_w > 1
-            else np.nan
-        )
-
-        birge_ratio = (
-            float(np.sqrt(chi2_red))
-            if n_w > 1
-            else np.nan
-        )
+        wm = float(np.sum(y_w * w) / w_sum)
+        sigma_wm = float(np.sqrt(1.0 / w_sum))
 
         w_frac = w / w_sum
 
         w_df["weight"] = w
         w_df["weight_frac"] = w_frac
 
-        w_df_sorted = w_df.sort_values(
-            "weight_frac",
-            ascending=False
-        )
+        w_df_sorted = w_df.sort_values("weight_frac", ascending=False)
 
-        top1_share = float(
-            w_df_sorted["weight_frac"].iloc[0]
-        )
+        top1_share = float(w_df_sorted["weight_frac"].iloc[0])
+        top3_share = float(w_df_sorted["weight_frac"].iloc[:3].sum())
+        top5_share = float(w_df_sorted["weight_frac"].iloc[:5].sum())
+        top10_share = float(w_df_sorted["weight_frac"].iloc[:10].sum())
 
-        top3_share = float(
-            w_df_sorted["weight_frac"].iloc[:3].sum()
-        )
-
-        top5_share = float(
-            w_df_sorted["weight_frac"].iloc[:5].sum()
-        )
-
-        top10_share = float(
-            w_df_sorted["weight_frac"].iloc[:10].sum()
-        )
-
-        n_eff_weights = float(
-            1.0 / np.sum(w_frac**2)
-        )
+        n_eff_weights = float(1.0 / np.sum(w_frac**2))
 
         def wm_without_top_k(k: int) -> tuple[float, float]:
-
             if n_w <= k:
                 return np.nan, np.nan
 
@@ -265,41 +180,25 @@ def compute_central_estimators(
             w_r = rem["weight"].to_numpy(dtype=float)
             y_r = rem["y_D"].to_numpy(dtype=float)
 
-            wm_r = float(
-                np.sum(y_r * w_r) / np.sum(w_r)
-            )
-
-            sig_r = float(
-                np.sqrt(1.0 / np.sum(w_r))
-            )
+            wm_r = float(np.sum(y_r * w_r) / np.sum(w_r))
+            sig_r = float(np.sqrt(1.0 / np.sum(w_r)))
 
             return wm_r, sig_r
 
         wm_no_top1, sig_no_top1 = wm_without_top_k(1)
-
         wm_no_top5, sig_no_top5 = wm_without_top_k(5)
 
-        abs_col = w_df[
-            "absorber_system_canonical"
-        ].fillna("UNSPECIFIED")
+        abs_col = w_df["absorber_system_canonical"].fillna("UNSPECIFIED")
 
         abs_weights = (
             w_df.assign(abs_grp=abs_col)
             .groupby("abs_grp")["weight_frac"]
-            .agg(
-                count="count",
-                total_weight_frac="sum"
-            )
-            .sort_values(
-                "total_weight_frac",
-                ascending=False
-            )
+            .agg(count="count", total_weight_frac="sum")
+            .sort_values("total_weight_frac", ascending=False)
             .reset_index()
         )
 
-        top_absorbers = abs_weights.head(5).to_dict(
-            orient="records"
-        )
+        top_absorbers = abs_weights.head(5).to_dict(orient="records")
 
         top5_records = w_df_sorted[
             [
@@ -313,24 +212,15 @@ def compute_central_estimators(
             ]
         ].head(5)
 
-        top5_records_list = top5_records.to_dict(
-            orient="records"
-        )
+        top5_records_list = top5_records.to_dict(orient="records")
 
     else:
-
-        wm = sigma_wm = chi2 = chi2_red = birge_ratio = np.nan
-
+        wm = sigma_wm = np.nan
         top1_share = top3_share = top5_share = np.nan
-
         top10_share = n_eff_weights = np.nan
-
         wm_no_top1 = sig_no_top1 = np.nan
-
         wm_no_top5 = sig_no_top5 = np.nan
-
         top_absorbers = []
-
         top5_records_list = []
 
     return {
@@ -354,9 +244,6 @@ def compute_central_estimators(
         "mad": mad,
         "min": float(np.min(y)) if n > 0 else np.nan,
         "max": float(np.max(y)) if n > 0 else np.nan,
-        "chi2": chi2,
-        "chi2_reduced": chi2_red,
-        "birge_ratio": birge_ratio,
         "weight_top1_share": top1_share,
         "weight_top3_share": top3_share,
         "weight_top5_share": top5_share,
@@ -372,85 +259,49 @@ def compute_central_estimators(
 
 
 def main() -> None:
-
     print("=" * 78)
     print("02_basic_statistics.py : Central Estimators & Weight Concentration")
     print("=" * 78)
 
     df_weighted = pd.read_csv(
-        os.path.join(
-            PROCESSED_DIR,
-            "deuterium_cleaned_weighted.csv"
-        )
+        os.path.join(PROCESSED_DIR, "deuterium_cleaned_weighted.csv")
     )
 
     df_unweighted = pd.read_csv(
-        os.path.join(
-            PROCESSED_DIR,
-            "deuterium_cleaned_unweighted.csv"
-        )
+        os.path.join(PROCESSED_DIR, "deuterium_cleaned_unweighted.csv")
     )
 
     subsets = {
-
         "OBS_INDIV_NEW": df_weighted[
             df_weighted["category"] == "OBS_INDIV_NEW"
         ].copy(),
-
         "OBS_COMP_NEW": df_weighted[
             df_weighted["category"] == "OBS_COMP_NEW"
         ].copy(),
-
         "BBN_PRED_NEW": df_weighted[
             df_weighted["category"] == "BBN_PRED_NEW"
         ].copy(),
-
         "OBS_INDIV_ALL": df_weighted[
-            df_weighted["category"].isin(
-                ["OBS_INDIV_NEW", "OBS_INDIV_REV"]
-            )
+            df_weighted["category"].isin(["OBS_INDIV_NEW", "OBS_INDIV_REV"])
         ].copy(),
-
         "OBS_ALL_CLEAN": df_weighted[
-            df_weighted["category"].str.startswith(
-                "OBS_", na=False
-            )
+            df_weighted["category"].str.startswith("OBS_", na=False)
         ].copy(),
-
         "ALL_CLEAN_WEIGHTED": df_weighted.copy(),
     }
 
     unweighted_checks = {}
 
-    for cat in [
-        "OBS_INDIV_NEW",
-        "OBS_COMP_NEW",
-        "BBN_PRED_NEW"
-    ]:
-
-        sub_u = df_unweighted[
-            df_unweighted["category"] == cat
-        ]
-
+    for cat in ["OBS_INDIV_NEW", "OBS_COMP_NEW", "BBN_PRED_NEW"]:
+        sub_u = df_unweighted[df_unweighted["category"] == cat]
         y_u = sub_u["y_D"].to_numpy(dtype=float)
 
         med_u = gott_binomial_median_ci(y_u)
-
-        am_u = (
-            float(np.mean(y_u))
-            if len(y_u) > 0
-            else np.nan
-        )
+        am_u = float(np.mean(y_u)) if len(y_u) > 0 else np.nan
 
         sig_am_u = (
-            float(
-                np.sqrt(
-                    np.sum((y_u - am_u) ** 2)
-                    / (len(y_u) ** 2)
-                )
-            )
-            if len(y_u) > 0
-            else np.nan
+            float(np.sqrt(np.sum((y_u - am_u) ** 2) / (len(y_u) ** 2)))
+            if len(y_u) > 0 else np.nan
         )
 
         unweighted_checks[cat] = {
@@ -467,12 +318,7 @@ def main() -> None:
     concentration_rows = []
 
     for name, sub_df in subsets.items():
-
-        res = compute_central_estimators(
-            sub_df,
-            name
-        )
-
+        res = compute_central_estimators(sub_df, name)
         all_results[name] = res
 
         summary_rows.append(
@@ -486,14 +332,11 @@ def main() -> None:
                 "Median": res["median"],
                 "Med_Gott_Lower": res["sigma_minus"],
                 "Med_Gott_Upper": res["sigma_plus"],
-                "Gott_Coverage_Pct": (
-                    res["gott_actual_coverage"] * 100.0
-                ),
+                "Gott_Coverage_Pct": res["gott_actual_coverage"] * 100.0,
                 "Med_RD_Err": res["sigma_med_RD"],
                 "Std_Dev": res["std"],
                 "IQR": res["iqr"],
                 "MAD": res["mad"],
-                "Chi2_Reduced": res["chi2_reduced"],
             }
         )
 
@@ -502,18 +345,10 @@ def main() -> None:
                 "Subset": name,
                 "N": res["N"],
                 "N_eff_Weights": res["n_eff_weights"],
-                "Top1_Weight_Pct": (
-                    res["weight_top1_share"] * 100.0
-                ),
-                "Top3_Weight_Pct": (
-                    res["weight_top3_share"] * 100.0
-                ),
-                "Top5_Weight_Pct": (
-                    res["weight_top5_share"] * 100.0
-                ),
-                "Top10_Weight_Pct": (
-                    res["weight_top10_share"] * 100.0
-                ),
+                "Top1_Weight_Pct": res["weight_top1_share"] * 100.0,
+                "Top3_Weight_Pct": res["weight_top3_share"] * 100.0,
+                "Top5_Weight_Pct": res["weight_top5_share"] * 100.0,
+                "Top10_Weight_Pct": res["weight_top10_share"] * 100.0,
                 "WM_Full": res["weighted_mean"],
                 "WM_Excl_Top1": res["wm_excl_top1"],
                 "WM_Excl_Top5": res["wm_excl_top5"],
@@ -521,37 +356,24 @@ def main() -> None:
         )
 
     df_summary = pd.DataFrame(summary_rows)
-
     df_conc = pd.DataFrame(concentration_rows)
 
     df_unw = pd.DataFrame.from_dict(
-        unweighted_checks,
-        orient="index"
-    ).reset_index(
-        names="Subset"
-    )
+        unweighted_checks, orient="index"
+    ).reset_index(names="Subset")
 
     df_summary.to_csv(
-        os.path.join(
-            TABLES_DIR,
-            "02_central_estimators_summary.csv"
-        ),
+        os.path.join(TABLES_DIR, "02_central_estimators_summary.csv"),
         index=False,
     )
 
     df_conc.to_csv(
-        os.path.join(
-            TABLES_DIR,
-            "02_weight_concentration_summary.csv"
-        ),
+        os.path.join(TABLES_DIR, "02_weight_concentration_summary.csv"),
         index=False,
     )
 
     df_unw.to_csv(
-        os.path.join(
-            TABLES_DIR,
-            "02_unweighted_inclusion_sensitivity.csv"
-        ),
+        os.path.join(TABLES_DIR, "02_unweighted_inclusion_sensitivity.csv"),
         index=False,
     )
 
@@ -561,19 +383,11 @@ def main() -> None:
     }
 
     with open(
-        os.path.join(
-            RESULTS_DIR,
-            "central_estimates.json"
-        ),
+        os.path.join(RESULTS_DIR, "central_estimates.json"),
         "w",
         encoding="utf-8"
     ) as f:
-
-        json.dump(
-            output_json,
-            f,
-            indent=4
-        )
+        json.dump(output_json, f, indent=4)
 
     print("\n--- CENTRAL ESTIMATORS (10^5 D/H) ---")
 
@@ -587,27 +401,18 @@ def main() -> None:
         "Median",
         "Med_Gott_Lower",
         "Med_Gott_Upper",
-        "Chi2_Reduced",
     ]
 
-    print(
-        df_summary[cols_show].to_string(index=False)
-    )
+    print(df_summary[cols_show].to_string(index=False))
 
     print("\n--- INVERSE-VARIANCE WEIGHT CONCENTRATION ---")
-
-    print(
-        df_conc.to_string(index=False)
-    )
+    print(df_conc.to_string(index=False))
 
     print(
         "\n--- UNWEIGHTED INCLUSION SENSITIVITY "
         "(including sigma=0 non-limits) ---"
     )
-
-    print(
-        df_unw.to_string(index=False)
-    )
+    print(df_unw.to_string(index=False))
 
     print("\n" + "=" * 78)
     print("02_basic_statistics.py Completed Successfully")
