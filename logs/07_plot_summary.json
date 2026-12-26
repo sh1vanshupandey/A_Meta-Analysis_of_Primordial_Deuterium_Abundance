@@ -1,11 +1,13 @@
 {
     "total_clean_weighted": 825,
-    "figures_generated": 9,
+    "figures_generated": 10,
     "formats": [
         "png (300 dpi)",
         "pdf",
         "eps"
     ],
+    "jaa_style_requested": true,
+    "residual_histogram_normalisation": "density within displayed range",
     "benchmarks": {
         "PDG_2025": 2.508,
         "Cooke_2014": 2.53,
