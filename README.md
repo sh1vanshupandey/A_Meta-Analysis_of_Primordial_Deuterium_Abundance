@@ -3,7 +3,7 @@
 A provenance-aware statistical analysis of published primordial deuterium
 abundance measurements spanning 1994–2026.
 
-**Researcher:** Shivanshu Pandey  
+**Student:** Shivanshu Pandey  
 **Supervisor:** Prof. Shantanu Desai  
 **Affiliation:** Department of Physics, Indian Institute of Technology Hyderabad
 
