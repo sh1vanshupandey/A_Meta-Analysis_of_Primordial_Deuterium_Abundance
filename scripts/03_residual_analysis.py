@@ -1,15 +1,6 @@
 """
-================================================================================
-Primordial Deuterium Meta-Analysis Project
+03_residual_analysis.py
 
-File    : scripts/03_residual_analysis.py
-Purpose : Compute all four normalized residual definitions (r_am, r_wm+,
-          r_wm-, r_med with asymmetric Gott errors) and zero-reflection
-          symmetrized residuals ({-r_i, +r_i}, 2N values) for each
-          provenance-separated subset. Masks non-positive denominators
-          in r_wm- as NaN (no clipping), computes 1/2/3-sigma containment
-          fractions, and exports diagnostic tables and comparison histograms.
-================================================================================
 """
 
 import json

@@ -1,16 +1,6 @@
 """
-================================================================================
-Primordial Deuterium Meta-Analysis Project
+01_load_data.py
 
-File    : scripts/01_load_data.py
-Purpose : Load, audit, validate, and clean the Primordial Deuterium Master
-          Database without modifying the raw file. Standardizes columns,
-          parses dates, preserves asymmetric uncertainties, logs all
-          exclusions (limits, zero/missing uncertainties), flags
-          exact/potential duplicates and repeated absorber systems,
-          separates provenance categories, and exports validated datasets,
-          bibliography, and audit tables.
-================================================================================
 """
 
 import json

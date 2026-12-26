@@ -1,15 +1,6 @@
 """
-================================================================================
-Primordial Deuterium Meta-Analysis Project
+02_basic_statistics.py
 
-File    : scripts/02_basic_statistics.py
-Purpose : Compute global central estimators (Arithmetic Mean, Inverse-Variance
-          Weighted Mean, Sample Median with exact Gott et al. 2001 binomial
-          68.27% CIs and Ramakrishnan & Desai 2023 asymptotic median error),
-          dispersion metrics (SD, MAD, IQR, reduced chi-square), and inverse-
-          variance weight concentration / leave-top-out sensitivity across
-          provenance-separated datasets.
-================================================================================
 """
 
 import json
